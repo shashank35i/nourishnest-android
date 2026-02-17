@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Baby/bottle icon for 6+ months category -->
+    <!-- Placeholder: Replace with custom baby bottle or feeding icon -->
+    <path
+        android:fillColor="@color/pink_600"
+        android:pathData="M9,2C9,1.45 9.45,1 10,1H14C14.55,1 15,1.45 15,2V4H16C17.1,4 18,4.9 18,6V8C18,9.1 17.1,10 16,10H15V20C15,21.1 14.1,22 13,22H11C9.9,22 9,21.1 9,20V10H8C6.9,10 6,9.1 6,8V6C6,4.9 6.9,4 8,4H9V2M11,3V5H13V3H11M8,6V8H16V6H8Z" />
+
+</vector>

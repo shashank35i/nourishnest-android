@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nn_background">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Preloader -->
+        <ProgressBar
+            android:id="@+id/progress_bar"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_centerInParent="true"
+            android:visibility="visible" />
+
+        <!-- Header with Back and More Buttons -->
+        <LinearLayout
+            android:id="@+id/header_layout"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp">
+
+            <ImageView
+                android:id="@+id/back_arrow"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_chevron_left"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:padding="4dp"
+                app:tint="@color/nn_on_surface" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <ImageView
+                android:id="@+id/more_button"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_more"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:padding="4dp"
+                android:contentDescription="More recipes" />
+
+
+        </LinearLayout>
+
+        <!-- Recipe Image -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/recipe_image_card"
+            android:layout_width="match_parent"
+            android:layout_height="240dp"
+            android:layout_below="@id/header_layout"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp">
+
+            <ImageView
+                android:id="@+id/recipe_image"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/default_recipe_image" />
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- Content Container -->
+        <LinearLayout
+            android:id="@+id/content_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/recipe_image_card"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp">
+
+            <!-- Recipe Title and Description -->
+            <TextView
+                android:id="@+id/recipe_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="24sp"
+                android:textColor="@color/pink_600"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"
+                android:fontFamily="@font/helvetica_bold" />
+
+            <TextView
+                android:id="@+id/recipe_description"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="A nutrient-rich blend for 6+ months"
+                android:textSize="14sp"
+                android:textColor="@color/gray_600"
+                android:layout_marginBottom="24dp"
+                android:fontFamily="@font/helvetica" />
+
+            <!-- Recipe Stats Grid -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="32dp">
+
+                <!-- Prep Time -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/clock"
+                        android:layout_marginBottom="8dp"
+                        app:tint="@color/pink_600" />
+
+                    <TextView
+                        android:id="@+id/prep_time_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Prep Time"
+                        android:textSize="12sp"
+                        android:textColor="@color/gray_500"
+                        android:layout_marginBottom="4dp"
+                        android:fontFamily="@font/helvetica" />
+
+                    <TextView
+                        android:id="@+id/prep_time"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="15 mins"
+                        android:textSize="14sp"
+                        android:textColor="@color/nn_on_surface"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/helvetica_bold" />
+
+                </LinearLayout>
+
+                <!-- Cook Time -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_timer"
+                        android:layout_marginBottom="8dp"
+                        app:tint="@color/pink_600" />
+
+                    <TextView
+                        android:id="@+id/cook_time_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Cook Time"
+                        android:textSize="12sp"
+                        android:textColor="@color/gray_500"
+                        android:layout_marginBottom="4dp"
+                        android:fontFamily="@font/helvetica" />
+
+                    <TextView
+                        android:id="@+id/cook_time"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="20 mins"
+                        android:textSize="14sp"
+                        android:textColor="@color/nn_on_surface"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/helvetica_bold" />
+
+                </LinearLayout>
+
+                <!-- Servings -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_cutlery"
+                        android:layout_marginBottom="8dp"
+                        app:tint="@color/pink_600" />
+
+                    <TextView
+                        android:id="@+id/servings_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Servings"
+                        android:textSize="12sp"
+                        android:textColor="@color/gray_500"
+                        android:layout_marginBottom="4dp"
+                        android:fontFamily="@font/helvetica" />
+
+                    <TextView
+                        android:id="@+id/servings"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="4 portions"
+                        android:textSize="14sp"
+                        android:textColor="@color/nn_on_surface"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/helvetica_bold" />
+
+                </LinearLayout>
+
+                <!-- Age -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_calendar_pink"
+                        android:layout_marginBottom="8dp"
+                        app:tint="@color/pink_600" />
+
+                    <TextView
+                        android:id="@+id/age_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Age"
+                        android:textSize="12sp"
+                        android:textColor="@color/gray_500"
+                        android:layout_marginBottom="4dp"
+                        android:fontFamily="@font/helvetica" />
+
+                    <TextView
+                        android:id="@+id/age"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="6+ Months"
+                        android:textSize="14sp"
+                        android:textColor="@color/nn_on_surface"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/helvetica_bold" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Ingredients Section -->
+            <TextView
+                android:id="@+id/ingredients_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ingredients"
+                android:textSize="20sp"
+                android:textColor="@color/pink_600"
+                android:textStyle="bold"
+                android:layout_marginBottom="16dp"
+                android:fontFamily="@font/helvetica_bold" />
+
+            <!-- Ingredient List -->
+            <LinearLayout
+                android:id="@+id/ingredients_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="32dp" />
+
+            <!-- Method Section -->
+            <TextView
+                android:id="@+id/method_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Method"
+                android:textSize="20sp"
+                android:textColor="@color/pink_600"
+                android:textStyle="bold"
+                android:layout_marginBottom="16dp"
+                android:fontFamily="@font/helvetica_bold" />
+
+            <!-- Method Steps -->
+            <LinearLayout
+                android:id="@+id/method_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="32dp" />
+
+            <!-- Nutrition Information Section -->
+            <TextView
+                android:id="@+id/nutrition_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nutrition Information"
+                android:textSize="20sp"
+                android:textColor="@color/pink_600"
+                android:textStyle="bold"
+                android:layout_marginBottom="16dp"
+                android:fontFamily="@font/helvetica_bold" />
+
+            <!-- Nutrition List -->
+            <LinearLayout
+                android:id="@+id/nutrition_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="32dp" />
+
+            <!-- Storage & Reheating Section -->
+            <TextView
+                android:id="@+id/storage_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Storage &amp; Reheating"
+                android:textSize="20sp"
+                android:textColor="@color/pink_600"
+                android:textStyle="bold"
+                android:layout_marginBottom="16dp"
+                android:fontFamily="@font/helvetica_bold" />
+
+            <TextView
+                android:id="@+id/storage_info"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Store in airtight containers in the refrigerator for up to 48 hours, or freeze in portions for up to 3 months. When reheating, ensure food is heated thoroughly and cooled to a safe temperature before serving."
+                android:textSize="16sp"
+                android:textColor="@color/nn_on_surface"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="32dp"
+                android:fontFamily="@font/helvetica" />
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</ScrollView>

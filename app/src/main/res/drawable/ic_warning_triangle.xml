@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="16dp"
+    android:height="16dp"
+    android:viewportWidth="16"
+    android:viewportHeight="16">
+
+    <!-- Warning triangle -->
+    <path
+        android:fillColor="@color/nn_warning"
+        android:pathData="M8.982,1.566a1.13,1.13 0,0 0,-1.964 0L0.165,13.233c-0.457,0.778 0.091,1.767 0.982,1.767h13.706c0.891,0 1.439,-0.989 0.982,-1.767L8.982,1.566zM8,5a0.905,0.905 0,0 1,0.9 0.995l-0.35,3.507a0.552,0.552 0,0 1,-1.1 0L7.1,5.995A0.905,0.905 0,0 1,8 5zM8.002,12a0.75,0.75 0,1 1,0 1.5a0.75,0.75 0,0 1,0 -1.5z"/>
+
+</vector>

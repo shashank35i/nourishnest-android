@@ -1,0 +1,19 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Clicked/Selected State -->
+    <item android:state_pressed="true">
+        <shape>
+            <gradient android:startColor="@color/nn_outline" android:endColor="@color/nn_surface_variant" android:angle="90"/>
+            <corners android:radius="20dp"/>
+            <padding android:left="8dp" android:top="8dp" android:right="8dp" android:bottom="8dp"/>
+        </shape>
+    </item>
+    <!-- Hover State (when touched but not pressed) -->
+
+    <item>
+        <shape>
+            <gradient android:startColor="@color/nn_surface" android:endColor="@color/nn_surface" android:angle="90"/>
+            <corners android:radius="20dp"/>
+            <padding android:left="8dp" android:top="8dp" android:right="8dp" android:bottom="8dp"/>
+        </shape>
+    </item>
+</selector>

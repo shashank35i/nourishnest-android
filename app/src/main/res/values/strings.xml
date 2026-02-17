@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">NourishNest</string>
+    <string name="default_web_client_id">000000000000-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.apps.googleusercontent.com</string>
+    <string name="terms_privacy">By continuing, you agree to our <font color='#2E7D6F'>Terms</font> and <font color='#2E7D6F'>Privacy Policy</font></string>
+</resources>

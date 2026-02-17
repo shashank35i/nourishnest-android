@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Shadow layer for elevation effect -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="8dp" />
+            <solid android:color="#20000000" /> <!-- Subtle black shadow -->
+            <padding
+                android:bottom="2dp"
+                android:left="2dp"
+                android:right="2dp"
+                android:top="2dp" />
+        </shape>
+    </item>
+    <!-- Main background layer -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="8dp" />
+            <solid android:color="#BFDBFE" /> <!-- Light blue background -->
+            <stroke
+                android:width="2dp"
+                android:color="@color/nn_tertiary" /> <!-- Darker blue border -->
+        </shape>
+    </item>
+</layer-list>

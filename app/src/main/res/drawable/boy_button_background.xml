@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Pressed state -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="28dp" />
+            <solid android:color="@color/nn_primary" /> <!-- Red for pressed state -->
+        </shape>
+    </item>
+    <!-- Selected state -->
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="28dp" />
+            <solid android:color="@color/nn_primary" /> <!-- Red for selected state -->
+        </shape>
+    </item>
+    <!-- Default state -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="28dp" />
+            <solid android:color="@color/nn_surface" /> <!-- White background for default state -->
+            <stroke
+                android:width="2dp"
+                android:color="@color/nn_primary" /> <!-- Blue stroke for Boy button -->
+        </shape>
+    </item>
+</selector>

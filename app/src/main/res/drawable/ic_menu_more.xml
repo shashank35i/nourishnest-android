@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Circle background -->
+    <path
+        android:fillColor="@color/nn_tertiary"
+        android:pathData="M50,2 A48,48 0 1,1 49.999,2 Z" />
+
+    <!-- 'm' (lowercase) - stroked path -->
+    <path
+        android:fillColor="@color/nn_on_surface00"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="
+            M18,64
+            L18,40
+            C18,36 22,34 28,40
+            L28,64
+            M28,64
+            L28,40
+            C28,36 32,34 36,40
+            L36,64" />
+
+    <!-- 'o' (lowercase) - stroked circle -->
+    <path
+        android:fillColor="@color/nn_on_surface00"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="
+            M57,50
+            A7,7 0 1,0 43,50
+            A7,7 0 1,0 57,50" />
+
+    <!-- 'r' (lowercase) - stroked path -->
+    <path
+        android:fillColor="@color/nn_on_surface00"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="
+            M63,64
+            L63,44
+            C63,40 67,40 67,44
+            C67,48 66,50 63,50" />
+
+    <!-- 'e' (lowercase) - stroked path with small center bar -->
+    <path
+        android:fillColor="@color/nn_on_surface00"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="
+            M84,50
+            C83,44 79,40 74,40
+            C68,40 64,44 64,50
+            C64,56 68,60 74,60
+            C79,60 83,56 84,50
+            M72,50 L80,50" />
+
+</vector>

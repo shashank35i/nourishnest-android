@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nn_background"
+    android:orientation="vertical">
+
+    <!-- Header with Back Button -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/nn_background"
+        android:paddingHorizontal="20dp">
+
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_chevron_left"
+            app:tint="@color/nn_on_surface" />
+
+    </RelativeLayout>
+
+    <!-- Main Content Container -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:paddingHorizontal="32dp"
+        android:layout_marginTop="-90dp"
+        android:paddingBottom="32dp">
+
+        <!-- First Content: Compass Screen -->
+        <LinearLayout
+            android:id="@+id/compass_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:visibility="visible">
+
+            <!-- Bell Icon Circle Background -->
+            <LinearLayout
+                android:id="@+id/icon_container"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:background="@drawable/circle_light_green_bg"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <com.airbnb.lottie.LottieAnimationView
+                    android:layout_width="88dp"
+                    android:layout_height="88dp"
+                    android:tag="lottie"
+                    app:lottie_rawRes="@raw/notify"
+                    app:lottie_autoPlay="true"
+                    app:lottie_loop="true" />
+
+            </LinearLayout>
+
+            <!-- Main Title -->
+            <TextView
+                android:id="@+id/tv_compass_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:text="Let us be your compass"
+                android:textColor="@color/nn_primary"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/helvetica_bold" />
+
+            <!-- Description Text -->
+            <TextView
+                android:id="@+id/tv_compass_description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Get recommendations and tips from our pediatric pros to help you raise a happy, healthy eater. You can always turn them off in Settings."
+                android:textColor="@color/nn_on_surface_variant"
+                android:textSize="16sp"
+                android:textAlignment="center"
+                android:lineSpacingExtra="4dp"
+                android:fontFamily="@font/helvetica" />
+
+        </LinearLayout>
+
+        <!-- Second Content: All Set Screen -->
+        <FrameLayout
+            android:id="@+id/all_set_content"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            android:visibility="gone">
+
+            <!-- Full-Screen Confetti Animation -->
+            <com.airbnb.lottie.LottieAnimationView
+                android:id="@+id/lottie_animation"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                app:lottie_rawRes="@raw/succconfetti"
+                android:layout_marginBottom="60dp"
+                app:lottie_autoPlay="true"
+                app:lottie_loop="false"
+                app:lottie_clipToCompositionBounds="false" />
+
+            <!-- Text Container -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:layout_gravity="center_vertical"
+                android:paddingTop="120dp">
+
+                <!-- Main Title -->
+                <TextView
+                    android:id="@+id/tv_all_set_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="40dp"
+                    android:text="You're All Set"
+                    android:textColor="@color/nn_primary"
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/helvetica_bold" />
+
+                <!-- Description Text -->
+                <TextView
+                    android:id="@+id/tv_all_set_description"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="We're ready when you (and your child) are."
+                    android:textColor="@color/nn_on_surface_variant"
+                    android:textSize="16sp"
+                    android:textAlignment="center"
+                    android:fontFamily="@font/helvetica" />
+
+            </LinearLayout>
+
+        </FrameLayout>
+
+        <!-- Continue Button (Shared) -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_continue"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="40dp"
+            android:background="@drawable/continue_button_background"
+            android:text="Continue"
+            android:textColor="@color/nn_on_primary"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/helvetica_bold"
+            android:elevation="0dp" />
+
+        <!-- Bottom Indicator -->
+        <View
+            android:layout_width="80dp"
+            android:layout_height="4dp"
+            android:layout_below="@id/btn_continue"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="20dp"
+            android:background="@color/nn_on_surface"
+            android:alpha="0.8" />
+
+    </RelativeLayout>
+
+</LinearLayout>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nn_primary">#8BD5C3</color>
+    <color name="nn_on_primary">#07312A</color>
+    <color name="nn_primary_container">#0F4C40</color>
+    <color name="nn_on_primary_container">#BDEDE2</color>
+
+    <color name="nn_secondary">#FFB59C</color>
+    <color name="nn_on_secondary">#4A1D10</color>
+    <color name="nn_secondary_container">#6A2B1B</color>
+    <color name="nn_on_secondary_container">#FFD6C7</color>
+
+    <color name="nn_tertiary">#B6C2FF</color>
+    <color name="nn_on_tertiary">#1A2460</color>
+    <color name="nn_tertiary_container">#2B3A80</color>
+    <color name="nn_on_tertiary_container">#DCE1FF</color>
+
+    <color name="nn_background">#12120F</color>
+    <color name="nn_surface">#1B1A16</color>
+    <color name="nn_surface_variant">#2A2924</color>
+    <color name="nn_on_surface">#EAE6DF</color>
+    <color name="nn_on_surface_variant">#C9C2B8</color>
+    <color name="nn_outline">#7D756B</color>
+
+    <color name="nn_error">#F2B8B5</color>
+    <color name="nn_on_error">#601410</color>
+    <color name="nn_error_container">#8C1D18</color>
+    <color name="nn_on_error_container">#F9DEDC</color>
+
+    <color name="nn_success">#63D18D</color>
+    <color name="nn_warning">#FBBF24</color>
+
+    <color name="nav_active">#8BD5C3</color>
+    <color name="nav_inactive">#A19B92</color>
+    <color name="ripple_color">#1A8BD5C3</color>
+
+    <color name="pink_600">#8BD5C3</color>
+    <color name="pink_400">#6FBFAE</color>
+    <color name="pink_50">#1B2A26</color>
+    <color name="background_light">#1B1A16</color>
+    <color name="primary_text">#EAE6DF</color>
+    <color name="secondary_text">#C9C2B8</color>
+    <color name="icon_tint">#FFFFFF</color>
+    <color name="gray_600">#C9C2B8</color>
+    <color name="gray_500">#AFA89F</color>
+</resources>

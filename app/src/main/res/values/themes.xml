@@ -1,0 +1,102 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.NourishNest" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/nn_primary</item>
+        <item name="colorOnPrimary">@color/nn_on_primary</item>
+        <item name="colorPrimaryContainer">@color/nn_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/nn_on_primary_container</item>
+
+        <item name="colorSecondary">@color/nn_secondary</item>
+        <item name="colorOnSecondary">@color/nn_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/nn_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/nn_on_secondary_container</item>
+
+        <item name="colorTertiary">@color/nn_tertiary</item>
+        <item name="colorOnTertiary">@color/nn_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/nn_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/nn_on_tertiary_container</item>
+
+        <item name="colorBackground">@color/nn_background</item>
+        <item name="colorSurface">@color/nn_surface</item>
+        <item name="colorSurfaceVariant">@color/nn_surface_variant</item>
+        <item name="colorOnSurface">@color/nn_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/nn_on_surface_variant</item>
+        <item name="colorOutline">@color/nn_outline</item>
+
+        <item name="colorError">@color/nn_error</item>
+        <item name="colorOnError">@color/nn_on_error</item>
+        <item name="colorErrorContainer">@color/nn_error_container</item>
+        <item name="colorOnErrorContainer">@color/nn_on_error_container</item>
+
+        <item name="android:statusBarColor">@color/nn_background</item>
+        <item name="android:navigationBarColor">@color/nn_background</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="23">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+
+        <item name="shapeAppearanceSmallComponent">@style/Shape.NourishNest.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/Shape.NourishNest.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/Shape.NourishNest.Large</item>
+
+        <item name="materialButtonStyle">@style/Widget.NourishNest.Button</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.NourishNest.Button.Outlined</item>
+        <item name="textInputStyle">@style/Widget.NourishNest.TextInput</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.NourishNest.BottomSheet</item>
+    </style>
+
+    <style name="Theme.NourishNest.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowSplashScreenBackground">@color/nn_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/nn_primary_container</item>
+        <item name="postSplashScreenTheme">@style/Theme.NourishNest</item>
+    </style>
+
+    <style name="ThemeOverlay.NourishNest.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+    </style>
+
+    <style name="Shape.NourishNest.Small" parent="">
+        <item name="cornerSize">10dp</item>
+    </style>
+    <style name="Shape.NourishNest.Medium" parent="">
+        <item name="cornerSize">14dp</item>
+    </style>
+    <style name="Shape.NourishNest.Large" parent="">
+        <item name="cornerSize">18dp</item>
+    </style>
+
+    <style name="Widget.NourishNest.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/nn_surface</item>
+        <item name="titleTextColor">@color/nn_on_surface</item>
+        <item name="subtitleTextColor">@color/nn_on_surface_variant</item>
+    </style>
+
+    <style name="Widget.NourishNest.Button" parent="Widget.Material3.Button">
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Widget.NourishNest.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textAllCaps">false</item>
+        <item name="strokeColor">@color/nn_outline</item>
+        <item name="android:textColor">@color/nn_on_surface</item>
+    </style>
+
+    <style name="Widget.NourishNest.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/nn_outline</item>
+        <item name="boxBackgroundColor">@color/nn_surface</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="hintTextColor">@color/nn_on_surface_variant</item>
+    </style>
+
+    <style name="TextAppearance.NourishNest.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">@color/nn_on_surface</item>
+    </style>
+    <style name="TextAppearance.NourishNest.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/nn_on_surface_variant</item>
+    </style>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Apple icon for fruit-based category -->
+    <!-- Placeholder: Classic apple shape with leaf -->
+    <path
+        android:fillColor="@color/pink_600"
+        android:pathData="M12,3C8,3 5,6 5,10C5,16 12,21 12,21S19,16 19,10C19,6 16,3 12,3M12,8C13.1,8 14,8.9 14,10S13.1,12 12,12S10,11.1 10,10S10.9,8 12,8Z" />
+
+    <!-- Apple leaf -->
+    <path
+        android:fillColor="@color/pink_600"
+        android:pathData="M13,2C13.5,2 14,2.5 14,3C14,3.5 13.5,4 13,4C12.5,4 12,3.5 12,3C12,2.5 12.5,2 13,2Z" />
+
+</vector>

@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nn_background"
+    android:orientation="vertical">
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="10dp"
+            android:paddingBottom="10dp">
+
+            <!-- Back Button -->
+            <ImageView
+                android:id="@+id/btn_back"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:padding="8dp"
+                android:layout_marginTop="10dp"
+                android:src="@drawable/ic_chevron_left"
+                android:layout_marginEnd="0dp" />
+
+            <!-- Header Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="15dp"
+                android:layout_marginTop="-50dp"
+                android:layout_marginBottom="20dp"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Your Plan for Today"
+                    android:textColor="@color/nn_primary"
+                    android:textSize="24sp"
+                    android:fontFamily="@font/helvetica_bold"
+                    android:layout_marginBottom="4dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Based on baby's age and goals"
+                    android:textColor="@color/nn_primary"
+                    android:textSize="14sp"
+                    android:fontFamily="@font/helvetica" />
+
+            </LinearLayout>
+
+            <!-- Article 1: How to introduce allergens safely -->
+            <LinearLayout
+                android:id="@+id/article_1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/article_card_background"
+                android:orientation="horizontal"
+                android:padding="20dp"
+                android:gravity="top"
+                android:clickable="true"
+                android:focusable="true">
+
+                <!-- Article Icon -->
+                <LinearLayout
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/circle_light_pink_bg"
+                    android:gravity="center"
+                    android:layout_marginEnd="16dp">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_plate_utensils_pink"
+                        app:tint="@color/nn_primary" />
+
+                </LinearLayout>
+
+                <!-- Article Content -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="How to introduce allergens safely"
+                        android:textColor="@color/nn_on_surface"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:fontFamily="sans-serif" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Learn the step-by-step process for introducing common allergens"
+                        android:textColor="@color/nn_on_surface_variant"
+                        android:textSize="14sp"
+                        android:lineSpacingExtra="2dp"
+                        android:fontFamily="sans-serif" />
+
+                    <!-- Read Time -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="16dp"
+                            android:layout_height="16dp"
+                            android:src="@drawable/clock"
+                            android:layout_marginEnd="6dp"
+                            app:tint="@color/nn_on_surface_variant" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="5 min read"
+                            android:textColor="@color/nn_on_surface_variant"
+                            android:textSize="12sp"
+                            android:fontFamily="sans-serif" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Article 2: Signs baby is ready for solids -->
+            <LinearLayout
+                android:id="@+id/article_2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/article_card_background"
+                android:orientation="horizontal"
+                android:padding="20dp"
+                android:gravity="top"
+                android:clickable="true"
+                android:focusable="true">
+
+                <!-- Article Icon -->
+                <LinearLayout
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/circle_light_pink_bg"
+                    android:gravity="center"
+                    android:layout_marginEnd="16dp">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_smile"
+                        app:tint="@color/nn_primary" />
+
+                </LinearLayout>
+
+                <!-- Article Content -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Signs baby is ready for solids"
+                        android:textColor="@color/nn_on_surface"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:fontFamily="sans-serif" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Key developmental signs that show readiness for first foods"
+                        android:textColor="@color/nn_on_surface_variant"
+                        android:textSize="14sp"
+                        android:lineSpacingExtra="2dp"
+                        android:fontFamily="sans-serif" />
+
+                    <!-- Read Time -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="16dp"
+                            android:layout_height="16dp"
+                            android:src="@drawable/clock"
+                            android:layout_marginEnd="6dp"
+                            app:tint="@color/nn_on_surface_variant" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="4 min read"
+                            android:textColor="@color/nn_on_surface_variant"
+                            android:textSize="12sp"
+                            android:fontFamily="sans-serif" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Article 3: Foods to avoid in early months -->
+            <LinearLayout
+                android:id="@+id/article_3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/article_card_background"
+                android:orientation="horizontal"
+                android:padding="20dp"
+                android:gravity="top"
+                android:clickable="true"
+                android:focusable="true">
+
+                <!-- Article Icon -->
+                <LinearLayout
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/circle_light_pink_bg"
+                    android:gravity="center"
+                    android:layout_marginEnd="16dp">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_warning_triangle"
+                        app:tint="@color/nn_primary" />
+
+                </LinearLayout>
+
+                <!-- Article Content -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Foods to avoid in early months"
+                        android:textColor="@color/nn_on_surface"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:fontFamily="sans-serif" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Complete guide to foods that aren't safe for babies"
+                        android:textColor="@color/nn_on_surface_variant"
+                        android:textSize="14sp"
+                        android:lineSpacingExtra="2dp"
+                        android:fontFamily="sans-serif" />
+
+                    <!-- Read Time -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="16dp"
+                            android:layout_height="16dp"
+                            android:src="@drawable/clock"
+                            android:layout_marginEnd="6dp"
+                            app:tint="@color/nn_on_surface_variant" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="6 min read"
+                            android:textColor="@color/nn_on_surface_variant"
+                            android:textSize="12sp"
+                            android:fontFamily="sans-serif" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Article 4: Best times to feed your baby -->
+            <LinearLayout
+                android:id="@+id/article_4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginBottom="40dp"
+                android:background="@drawable/article_card_background"
+                android:orientation="horizontal"
+                android:padding="20dp"
+                android:gravity="top"
+                android:clickable="true"
+                android:focusable="true">
+
+                <!-- Article Icon -->
+                <LinearLayout
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/circle_light_pink_bg"
+                    android:gravity="center"
+                    android:layout_marginEnd="16dp">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/clock"
+                        app:tint="@color/nn_primary" />
+
+                </LinearLayout>
+
+                <!-- Article Content -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Best times to feed your baby"
+                        android:textColor="@color/nn_on_surface"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:fontFamily="sans-serif" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Creating an optimal feeding schedule for your little one"
+                        android:textColor="@color/nn_on_surface_variant"
+                        android:textSize="14sp"
+                        android:lineSpacingExtra="2dp"
+                        android:fontFamily="sans-serif" />
+
+                    <!-- Read Time -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="16dp"
+                            android:layout_height="16dp"
+                            android:src="@drawable/clock"
+                            android:layout_marginEnd="6dp"
+                            app:tint="@color/nn_on_surface_variant" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="3 min read"
+                            android:textColor="@color/nn_on_surface_variant"
+                            android:textSize="12sp"
+                            android:fontFamily="sans-serif" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- Home Indicator -->
+    <View
+        android:layout_width="134dp"
+        android:layout_height="5dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp"
+        android:background="@color/nn_on_surface"
+        android:alpha="0.8" />
+
+</LinearLayout>

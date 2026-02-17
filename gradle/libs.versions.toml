@@ -1,0 +1,33 @@
+[versions]
+cardviewVersion = "1.0.0"
+firebaseStorage = "22.0.0"
+googleServices = "4.4.2" # Latest version as of July 2025
+firebaseAuth = "23.0.0"
+firebaseDatabase = "21.0.0"
+googleId = "1.1.1" # Google Identity Services
+androidApplication = "8.1.0"
+appcompat = "1.6.1"
+lottieVersion = "6.4.0"
+material = "1.9.0"
+junit = "4.13.2"
+extJunit = "1.1.5"
+espressoCore = "3.5.1"
+picasso = "2.71828"
+
+[libraries]
+android-lottie = { module = "com.airbnb.android:lottie", version.ref = "lottieVersion" }
+androidx-cardview = { module = "androidx.cardview:cardview", version.ref = "cardviewVersion" }
+firebase-auth = { module = "com.google.firebase:firebase-auth", version.ref = "firebaseAuth" }
+firebase-database = { module = "com.google.firebase:firebase-database", version.ref = "firebaseDatabase" }
+firebase-storage = { module = "com.google.firebase:firebase-storage", version.ref = "firebaseStorage" }
+google-id = { module = "com.google.android.libraries.identity.googleid:googleid", version.ref = "googleId" }
+appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appcompat" }
+material = { module = "com.google.android.material:material", version.ref = "material" }
+junit = { module = "junit:junit", version.ref = "junit" }
+ext-junit = { module = "androidx.test.ext:junit", version.ref = "extJunit" }
+espresso-core = { module = "androidx.test.espresso:espresso-core", version.ref = "espressoCore" }
+picasso = { module = "com.squareup.picasso:picasso", version.ref = "picasso" }
+
+[plugins]
+google-services = { id = "com.google.gms.google-services", version.ref = "googleServices" }
+android-application = { id = "com.android.application", version.ref = "androidApplication" }

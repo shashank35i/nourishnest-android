@@ -1,0 +1,714 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nn_background">
+
+    <!-- Cooking Layout -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cooking_layout"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:paddingLeft="20dp"
+        android:paddingEnd="20dp"
+        android:paddingStart="20dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:paddingTop="15dp"
+            android:paddingBottom="0dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <!-- Logo Container -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/logo_container"
+                android:layout_width="160dp"
+                android:layout_height="160dp"
+                android:layout_marginBottom="8dp"
+                app:cardBackgroundColor="@color/nn_surface"
+                app:cardCornerRadius="80dp"
+                app:cardElevation="0dp">
+
+                <ImageView
+                    android:id="@+id/logo_image"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="NourishNest Logo"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/ic_logo" />
+            </androidx.cardview.widget.CardView>
+
+            <!-- Who are we cooking for? Title -->
+            <TextView
+                android:id="@+id/tv_cooking_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="Who are we cooking for?"
+                android:textColor="@color/nn_primary"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <!-- Boy/Girl Selection -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginBottom="8dp"
+                android:orientation="horizontal">
+
+                <!-- Boy Button -->
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btn_boy"
+                    android:layout_width="0dp"
+                    android:layout_height="56dp"
+                    android:layout_marginRight="8dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/boy_button_background"
+                    android:text="Boy"
+                    android:textColor="@color/button_text_color"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="8dp"
+                    android:textStyle="normal" />
+
+                <!-- Girl Button -->
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btn_girl"
+                    android:layout_width="0dp"
+                    android:layout_marginBottom="8dp"
+                    android:layout_height="56dp"
+                    android:layout_marginLeft="8dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/girl_button_background"
+                    android:text="Girl"
+                    android:textColor="@color/button_text_color"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Child Name Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginBottom="8dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="4dp"
+                    android:text="Child Name"
+                    android:textColor="@color/nn_on_surface"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/et_child_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:background="@drawable/input_field_background"
+                    android:hint="Enter child's name"
+                    android:inputType="textPersonName|textCapWords"
+                    android:maxLines="1"
+                    android:paddingHorizontal="8dp"
+                    android:textColor="@color/nn_on_surface"
+                    android:textColorHint="@color/nn_on_surface_variant"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <!-- Date of Birth Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginBottom="8dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="4dp"
+                    android:text="Date of Birth"
+                    android:textColor="@color/nn_on_surface"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:background="@drawable/input_field_background"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="8dp">
+
+                    <TextView
+                        android:id="@+id/tv_select_date"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Select date"
+                        android:textColor="@color/nn_on_surface_variant"
+                        android:textSize="16sp" />
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:contentDescription="Calendar Icon"
+                        android:src="@drawable/ic_calendar"
+                        app:tint="@color/nn_on_surface_variant" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Premature Baby Toggle -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginBottom="8dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Is your baby born prematurely?"
+                    android:textColor="@color/nn_on_surface"
+                    android:textSize="16sp" />
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:id="@+id/switch_premature"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="false"
+                    app:thumbTint="@color/nn_on_primary"
+                    app:trackTint="@color/nn_surface_variant" />
+            </LinearLayout>
+
+            <!-- Info Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginBottom="18dp"
+                app:cardBackgroundColor="@color/nn_surface"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="8dp">
+
+                    <!-- Info Icon -->
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_marginRight="8dp"
+                        android:layout_marginTop="2dp"
+                        app:cardBackgroundColor="@color/nn_primary"
+                        app:cardCornerRadius="12dp"
+                        app:cardElevation="0dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:text="!"
+                            android:textColor="@color/nn_on_primary"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+                    </androidx.cardview.widget.CardView>
+
+                    <!-- Info Text -->
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Choosing your child's age ensures safe and age-appropriate meal plans. We recommend meal plans from 6 months to 8 years."
+                        android:textColor="@color/nn_on_surface"
+                        android:textSize="14sp"
+                        android:lineSpacingExtra="4dp" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Link Partner Code Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginBottom="8dp"
+                android:orientation="vertical">
+
+
+
+                <!-- Buttons Container -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="8dp"
+                    android:layout_marginBottom="8dp"
+
+                    android:orientation="horizontal">
+
+                    <!-- Link Now Button -->
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/btn_link_now"
+                        android:layout_width="0dp"
+                        android:layout_height="56dp"
+                        android:layout_marginRight="4dp"
+                        android:layout_weight="1"
+                        android:visibility="gone"
+                        android:layout_marginEnd="4dp"
+                        android:background="@drawable/link_button_background"
+                        android:text="Link Now"
+                        android:textColor="@color/nn_on_primary"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <!-- Continue Button -->
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/btn_continue_cooking"
+                        android:layout_width="0dp"
+                        android:layout_height="56dp"
+                        android:layout_marginLeft="4dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="4dp"
+                        android:background="@drawable/continue_button_background"
+                        android:text="Continue"
+                        android:textColor="@color/nn_on_primary"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Terms and Privacy Text -->
+            <TextView
+                android:id="@+id/tv_terms_privacy"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:text="@string/terms_privacy"
+                android:textColor="@color/nn_on_surface_variant"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Personalize Layout -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/personalize_layout"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Header Section -->
+        <LinearLayout
+            android:id="@+id/header_layout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <!-- Back Button -->
+            <ImageButton
+                android:id="@+id/btn_back"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Back"
+                android:src="@drawable/ic_chevron_left"
+                app:tint="@color/nn_primary" />
+
+            <!-- Spacer to push Help button to the right -->
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
+
+            <!-- Help Button -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                app:cardBackgroundColor="@color/nn_surface"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="2dp">
+
+                <ImageView
+                    android:id="@+id/btn_help"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="Help"
+                    android:src="@drawable/ic_question_mark"
+                    app:tint="@color/nn_primary" />
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+
+        <!-- Main Content Container -->
+        <ScrollView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="8dp"
+            app:layout_constraintTop_toBottomOf="@+id/header_layout"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+
+                <!-- Logo Container -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/logo_container_personalize"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="24dp"
+                    app:cardBackgroundColor="@color/nn_surface"
+                    app:cardCornerRadius="70dp"
+                    app:cardElevation="0dp">
+
+                    <ImageView
+                        android:id="@+id/logo_image_personalize"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:layout_gravity="center"
+                        android:contentDescription="NourishNest Logo"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/ic_logo" />
+                </androidx.cardview.widget.CardView>
+
+                <!-- Title Section -->
+                <TextView
+                    android:id="@+id/tv_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="24dp"
+                    android:layout_marginBottom="8dp"
+                    android:gravity="center"
+                    android:text="Let's Personalize Your Plan"
+                    android:textColor="@color/nn_primary"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+
+                <!-- Subtitle -->
+                <TextView
+                    android:id="@+id/tv_subtitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="32dp"
+                    android:layout_marginBottom="32dp"
+                    android:gravity="center"
+                    android:text="Answer a few questions to get a meal plan that suits your baby's needs."
+                    android:textColor="@color/nn_secondary"
+                    android:textSize="14sp" />
+
+                <!-- Weight Question Card -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="24dp"
+                    android:layout_marginBottom="16dp"
+                    app:cardBackgroundColor="@color/nn_surface"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="0dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="20dp">
+
+                        <!-- Weight Question Header -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:layout_marginBottom="12dp">
+
+                            <!-- Weight Icon -->
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:layout_marginEnd="12dp"
+                                android:layout_marginRight="12dp"
+                                app:cardBackgroundColor="@color/nn_secondary_container"
+                                app:cardCornerRadius="14dp"
+                                app:cardElevation="0dp">
+
+                                <ImageView
+                                    android:layout_width="16dp"
+                                    android:layout_height="16dp"
+                                    android:layout_gravity="center"
+                                    android:contentDescription="Weight Icon"
+                                    android:src="@drawable/weight"
+                                    app:tint="@color/nn_primary" />
+                            </androidx.cardview.widget.CardView>
+
+                            <!-- Question Text -->
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="What's your baby's current weight?"
+                                android:textColor="@color/nn_on_surface"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <!-- Weight Input -->
+                        <EditText
+                            android:id="@+id/et_weight"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:background="@drawable/input_field_gray_background"
+                            android:hint="Enter weight in kg"
+                            android:inputType="numberDecimal"
+                            android:maxLines="1"
+                            android:paddingHorizontal="16dp"
+                            android:textColor="@color/nn_on_surface"
+                            android:textColorHint="@color/nn_on_surface_variant"
+                            android:textSize="16sp" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Allergies Question Card -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="24dp"
+                    android:layout_marginBottom="16dp"
+                    app:cardBackgroundColor="@color/nn_surface"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="0dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="20dp">
+
+                        <!-- Allergies Question Header -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:layout_marginBottom="12dp">
+
+                            <!-- Allergies Icon -->
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:layout_marginEnd="12dp"
+                                android:layout_marginRight="12dp"
+                                app:cardBackgroundColor="@color/nn_tertiary_container"
+                                app:cardCornerRadius="14dp"
+                                app:cardElevation="0dp">
+
+                                <ImageView
+                                    android:layout_width="16dp"
+                                    android:layout_height="16dp"
+                                    android:layout_gravity="center"
+                                    android:contentDescription="Allergies Icon"
+                                    android:src="@drawable/ic_warning_triangle"
+                                    app:tint="@color/nn_warning" />
+                            </androidx.cardview.widget.CardView>
+
+                            <!-- Question Text -->
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="Does your baby have any allergies?"
+                                android:textColor="@color/nn_on_surface"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <!-- Allergies Input -->
+                        <EditText
+                            android:id="@+id/et_allergies"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:background="@drawable/input_field_gray_background"
+                            android:hint="Peanuts, Dairy..."
+                            android:inputType="textMultiLine|textCapWords"
+                            android:maxLines="1"
+                            android:paddingHorizontal="16dp"
+                            android:textColor="@color/nn_on_surface"
+                            android:textColorHint="@color/nn_on_surface_variant"
+                            android:textSize="16sp" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Eating Pattern Card -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="24dp"
+                    android:layout_marginBottom="32dp"
+                    app:cardBackgroundColor="@color/nn_surface"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="0dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="20dp">
+
+                        <!-- Eating Pattern Header -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:layout_marginBottom="16dp">
+
+                            <!-- Eating Pattern Icon -->
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:layout_marginEnd="12dp"
+                                android:layout_marginRight="12dp"
+                                app:cardBackgroundColor="@color/nn_primary_container"
+                                app:cardCornerRadius="14dp"
+                                app:cardElevation="0dp">
+
+                                <ImageView
+                                    android:layout_width="16dp"
+                                    android:layout_height="16dp"
+                                    android:layout_gravity="center"
+                                    android:contentDescription="Eating Pattern Icon"
+                                    android:src="@drawable/ic_cutlery"
+                                    app:tint="@color/nn_tertiary" />
+                            </androidx.cardview.widget.CardView>
+
+                            <!-- Question Text -->
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="Select your baby's eating pattern:"
+                                android:textColor="@color/nn_on_surface"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <!-- Radio Options -->
+                        <RadioGroup
+                            android:id="@+id/rg_eating_pattern"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <RadioButton
+                                android:id="@+id/rb_eats_everything"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:background="@drawable/radio_option_background"
+                                android:button="@null"
+                                android:drawableEnd="@drawable/radio_button_selector"
+                                android:drawableRight="@drawable/radio_button_selector"
+                                android:gravity="center_vertical"
+                                android:paddingHorizontal="16dp"
+                                android:text="Eats everything"
+                                android:textColor="@color/nn_on_surface"
+                                android:textSize="16sp" />
+
+                            <RadioButton
+                                android:id="@+id/rb_picky_eater"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:background="@drawable/radio_option_background"
+                                android:button="@null"
+                                android:drawableEnd="@drawable/radio_button_selector"
+                                android:drawableRight="@drawable/radio_button_selector"
+                                android:gravity="center_vertical"
+                                android:paddingHorizontal="16dp"
+                                android:text="Picky eater"
+                                android:textColor="@color/nn_on_surface"
+                                android:textSize="16sp" />
+
+                            <RadioButton
+                                android:id="@+id/rb_needs_weight_gain"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:background="@drawable/radio_option_background"
+                                android:button="@null"
+                                android:drawableEnd="@drawable/radio_button_selector"
+                                android:drawableRight="@drawable/radio_button_selector"
+                                android:gravity="center_vertical"
+                                android:paddingHorizontal="16dp"
+                                android:text="Needs weight gain"
+                                android:textColor="@color/nn_on_surface"
+                                android:textSize="16sp" />
+
+                            <RadioButton
+                                android:id="@+id/rb_transitioning_to_solids"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:background="@drawable/radio_option_background"
+                                android:button="@null"
+                                android:drawableEnd="@drawable/radio_button_selector"
+                                android:drawableRight="@drawable/radio_button_selector"
+                                android:gravity="center_vertical"
+                                android:paddingHorizontal="16dp"
+                                android:text="Transitioning to solids"
+                                android:textColor="@color/nn_on_surface"
+                                android:textSize="16sp" />
+                        </RadioGroup>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Continue Button -->
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btn_continue_personalize"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginHorizontal="24dp"
+                    android:layout_marginBottom="24dp"
+                    android:background="@drawable/continue_button_background"
+                    android:text="Continue"
+                    android:textColor="@color/nn_on_primary"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </ScrollView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

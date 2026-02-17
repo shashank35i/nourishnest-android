@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nn_background">
+
+    <!-- Header -->
+    <LinearLayout
+        android:id="@+id/header_layout"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:background="@color/nn_surface"
+        android:elevation="2dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Grocery Basket"
+            android:textSize="18sp"
+            android:textColor="@color/nn_on_surface"
+            android:textStyle="bold"
+            android:fontFamily="@font/helvetica_bold"
+            android:gravity="center"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="8dp" />
+
+    </LinearLayout>
+
+    <!-- Generate Button -->
+    <Button
+        android:id="@+id/generate_button"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_below="@id/header_layout"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:text="Generate from Meal Plan"
+        android:textColor="@color/nn_on_primary"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/helvetica_bold"
+        android:background="@drawable/pink_button_bg"
+        android:drawableStart="@drawable/ic_sparkles"
+        android:drawablePadding="8dp"
+        android:gravity="center"
+        android:elevation="2dp" />
+
+    <!-- Main Content ScrollView -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_below="@id/generate_button"
+        android:layout_above="@id/bottom_container"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="16dp">
+
+            <!-- Veggies Section -->
+            <LinearLayout
+                android:id="@+id/veggies_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Veggies"
+                    android:textSize="18sp"
+                    android:layout_marginEnd="8dp"
+                    android:textColor="@color/nn_on_surface"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/helvetica_bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textSize="0sp" />
+
+            </LinearLayout>
+
+            <!-- Veggie Items Container -->
+            <LinearLayout
+                android:id="@+id/veggies_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Fruits Section -->
+            <LinearLayout
+                android:id="@+id/fruits_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Fruits"
+                    android:textSize="18sp"
+                    android:layout_marginEnd="8dp"
+                    android:textColor="@color/nn_on_surface"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/helvetica_bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textSize="0sp" />
+
+            </LinearLayout>
+
+            <!-- Fruit Items Container -->
+            <LinearLayout
+                android:id="@+id/fruits_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Grains & Cereals Section -->
+            <LinearLayout
+                android:id="@+id/grains_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Grains &amp; Cereals"
+                    android:textSize="18sp"
+                    android:layout_marginEnd="8dp"
+                    android:textColor="@color/nn_on_surface"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/helvetica_bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textSize="0sp" />
+
+            </LinearLayout>
+
+            <!-- Grains Items Container -->
+            <LinearLayout
+                android:id="@+id/grains_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Dairy & Liquids Section -->
+            <LinearLayout
+                android:id="@+id/dairy_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Dairy &amp; Liquids"
+                    android:textSize="18sp"
+                    android:layout_marginEnd="8dp"
+                    android:textColor="@color/nn_on_surface"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/helvetica_bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textSize="0sp" />
+
+            </LinearLayout>
+
+            <!-- Dairy Items Container -->
+            <LinearLayout
+                android:id="@+id/dairy_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Pantry Basics Section -->
+            <LinearLayout
+                android:id="@+id/pantry_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Pantry Basics"
+                    android:textSize="18sp"
+                    android:layout_marginEnd="8dp"
+                    android:textColor="@color/nn_on_surface"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/helvetica_bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textSize="0sp" />
+
+            </LinearLayout>
+
+            <!-- Pantry Items Container -->
+            <LinearLayout
+                android:id="@+id/pantry_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="24dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- Fixed Bottom Container -->
+    <LinearLayout
+        android:id="@+id/bottom_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="16dp"
+        android:background="@color/nn_surface"
+        android:elevation="4dp">
+
+        <TextView
+            android:id="@+id/add_something_else"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Add something else..."
+            android:textSize="16sp"
+            android:textColor="@color/nn_on_surface_variant"
+            android:fontFamily="@font/helvetica_boldoblique"
+            android:background="?attr/selectableItemBackground"
+            android:padding="8dp" />
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/fab_add"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_add"
+            app:backgroundTint="@color/nn_primary"
+            app:tint="@color/nn_on_primary"
+            app:elevation="1dp"
+            app:fabSize="normal" />
+
+    </LinearLayout>
+
+</RelativeLayout>
