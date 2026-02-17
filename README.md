@@ -238,4 +238,4 @@ Open in Android Studio and sync Gradle.
 
 ## License
 
-MIT License. See `LICENSE` if included.
+MIT License. See `LICENSE`.
